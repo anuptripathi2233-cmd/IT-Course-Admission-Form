@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Course Admission Form</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+   <main >
+     <h1>IT Course Admission Form</h1>
+
+    <h2>1. Personal Information</h2>
+    <div>
+        <form>
+            <label><b>Full Name</b></label> <br>
+            <input type="text" placeholder="Enter your full name"> 
+            <br>
+
+            <label><b>Email Address</b></label> <br>
+            <input type="email" placeholder="Enter your email"> 
+            <br>
+
+            <label><b>Mobile Number</b></label> <br>
+            <input type="tel" placeholder="Enter 10 digit mobile number"> 
+            <br>
+
+            <label><b>Date of Birth</b></label> <br>
+            <input type="date" > 
+            <br>
+
+            <label><b>Gender</b></label> <br>
+            <input type="radio" name="genger">Male
+            <input type="radio" name="genger"> Female
+            <input type="radio" name="genger"> Other
+            <br>
+
+            <label><b>Upload Profile Photo</b></label> <br>
+            <input class="file" type="file" placeholder="No file chosen">
+            <br>
+        </form>
+    </div>
+    <br>
+
+    <div>
+        <form>
+            <h2>2. Educational Details</h2>
+
+    <label><b>Highest Qualification</b></label>
+    <br>
+            <select>
+                <option value="">Select Qualification</option>
+                <option value=""> 10th</option>
+                <option value="">12th</option>
+                <option value="">Diploma</option>
+                <option value="">UG</option>
+                <option value="">PG</option>
+
+            </select>          
+              <br>
+
+    <label><b>College Name</b></label>
+    <br>
+            <input type="text" placeholder="Enter college name">
+            <br>
+
+    <label><b>Year of Passing</b></label> <br>
+            <input type="text" placeholder="Enter college name">
+            <br>
+            
+    <label><b>Percentage</b></label> <br>
+            <input type="number" placeholder="Enter percentage">
+            <br>
+        </form>
+    </div>
+
+    <h2>3. Course Selection</h2>
+
+    <div>
+        <form>
+            <label><b>Select Course</b></label>
+    <br>
+            <select>
+                <option value="">Choose a Course</option>
+                <option value="">Java Full Stack</option>
+                <option value="">Pyhton Full Stack</option>
+                <option value="">Data Science</option>
+                <option value="">Data Analytics</option>
+
+            </select>          
+              <br>
+    
+    <label><b>Preferred Batch</b></label> <br>
+            <input type="radio" name="batch" > Weekday
+            <input type="radio" name="batch" > Weekend
+            <br>
+    <label><b>Learning Mode</b></label> <br>
+            <input type="radio" name="mode" > Online
+            <input type="radio" name="mode" > Offline
+            <br>
+    <label><b>Technical Skills Known</b></label> <br>
+            <input type="checkbox" > HTML
+            <input type="checkbox" > css
+            <input type="checkbox" > Java
+            <input type="checkbox" > Java
+            <br>
+        </form>
+    </div>
+
+    <h2>4. Additional Information</h2>
+
+    <div>
+        <form>
+            <label><b>Address</b></label> <br>
+            <textarea placeholder="Enter your address"></textarea> <br>
+
+        
+            <label><b>Why do you want to join this course?</b></label> <br>
+            <textarea placeholder="Write a few lines..."></textarea> <br>
+
+            <label><b>Upload Resume (PDF)</b></label>
+            <input class="file" type="file" placeholder="No file chosen">
+            <br>
+
+            <input type="checkbox"> I agree to the terms and conditions.
+
+        </form>
+    </div>
+
+    <button class="submit" type="submit">Submit Application</button> <button class="reset" type="reset">Reset Form</button>
+   </main>
+</body>
+</html>

@@ -1,0 +1,87 @@
+body{
+    background-color: #eaf0f6;
+    font-family:Arial, Helvetica, sans-serif;
+}
+ h2{
+    /* text-decoration: underline; */
+    color: rgb(25, 25, 137);
+    border-bottom: 2px solid  rgb(149, 149, 231);
+}
+h1{
+    text-align: center;
+    color: rgb(25, 25, 137);
+}
+
+label{
+    margin-top: 15px;
+    display: block;
+}
+main{
+    background-color: white;margin-left: 200px;
+    border-radius: 10px;
+    margin-right: 200px;
+    padding: 20px 100px;
+
+
+}
+input[type="text"],select{
+
+    width: 930px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+input[type="tel"]{
+   width: 930px;
+    padding: 5px;
+    border-radius: 5px;
+}
+input[type="email"]{
+    width: 930px;
+    padding: 5px;
+    border-radius: 5px;
+}
+input[type="date"]{
+    width: 930px;
+    padding: 5px;
+    border-radius: 5px;
+}
+input[type="file"]{
+    width: 930px;
+    padding: 5px;
+    border-radius: 5px;
+}
+input[type="number"]{
+    width: 930px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+
+.submit{
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+    cursor: pointer;
+    background-color: rgb(29, 29, 107);
+    color: white;
+}
+
+.reset{
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+    cursor: pointer;
+    background-color: rgb(51, 51, 50);
+    color: white;
+}
+textarea{
+    width:930px;
+    height: 100px;
+}
+.file{
+    border: solid;
+    border-color: rgb(65, 63, 63);
+    border-radius: 5px;
+    
+}
